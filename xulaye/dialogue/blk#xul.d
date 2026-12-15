@@ -221,7 +221,7 @@ Range("Imoen2",30)
 Global("LK#XulImoen","GLOBAL",1)
 ~
 THEN BLK#XUL XulImoen2
-  @74  DO ~SetGlobal("LK#XulAnomen","GLOBAL",2)~
+  @74  DO ~SetGlobal("LK#XulImoen","GLOBAL",2)~
   == IMOEN2J @75
   == BLK#XUL @76
   == IMOEN2J @77
@@ -571,7 +571,7 @@ Global("LK#XulImoen","GLOBAL",2)
 Global("LK#XulayeKnows","GLOBAL",1)
 ~
 THEN BLK#XUL XulImoen2
-  @207  DO ~SetGlobal("LK#XulAnomen","GLOBAL",3)~
+  @207  DO ~SetGlobal("LK#XulImoen","GLOBAL",3)~
   == IMOEN2J @208
   == BLK#XUL @209
   == IMOEN2J @210

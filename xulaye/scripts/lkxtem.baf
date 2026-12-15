@@ -58,6 +58,7 @@ THEN
     EraseJournalEntry(15793)
     EraseJournalEntry(15792)
     EraseJournalEntry(23424)
+    EraseJournalEntry(@2)
     EraseJournalEntry(@3)
     EraseJournalEntry(@4)
     EraseJournalEntry(@5)
@@ -67,6 +68,5 @@ THEN
     EraseJournalEntry(@9)
     EraseJournalEntry(@10)
     EraseJournalEntry(@11)
-    EraseJournalEntry(@12)
     IncrementGlobal("LK#XulEraseUDJournal","GLOBAL",1)
 END

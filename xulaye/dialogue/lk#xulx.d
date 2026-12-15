@@ -1,16 +1,16 @@
 // ---------------------------------------------
 // Xulaye left party angry dialogue...
 // ---------------------------------------------
-BEGIN LK#XULX
 BEGIN LK#XTM3
+BEGIN LK#XULX
 
 // Winning scene
-IF ~Global("LK#XulayeWins","GLOBAL",3) Global("PlayerLooksLikeDrow","GLOBAL",1)~ LK#XulScene
+IF ~Global("LK#XulayeWins","GLOBAL",3) Global("PlayerLooksLikeDrow","GLOBAL",1)~ LK#XulSceneDisguised
   SAY @0
   IF ~~ DO ~IncrementGlobal("LK#XulayeWins","GLOBAL",1) ClearAllActions() StartCutSceneMode() StartCutScene("lk#xcut5")~ EXIT
 END
 
-CHAIN IF ~Global("LK#XulayeWins","GLOBAL",3) !Global("PCLooksLikeDrow","GLOBAL",1)~ THEN LK#XULX LK#XulScene
+CHAIN IF ~Global("LK#XulayeWins","GLOBAL",3) !Global("PlayerLooksLikeDrow","GLOBAL",1)~ THEN LK#XULX LK#XulScene
   @0
   == LK#XTM3 @1
   == LK#XULX @2

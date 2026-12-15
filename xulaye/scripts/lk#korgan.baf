@@ -3,7 +3,7 @@
 // ---------------------------------------
 
 IF
-    Global("LK#KorganPits","LOCALS",0)
+    Global("LK#KorganPits","GLOBAL",0)
     Global("LK#KorganPitsCheck","LOCALS",0)
     OR(11)
       AreaCheck("AR2200")

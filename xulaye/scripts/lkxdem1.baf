@@ -80,7 +80,7 @@ END
 
 // Letting players leave the area...
 IF
-    Global("LK#XOpen","GLOBAL",0)
+    Global("LK#XDemOpen","GLOBAL",0)
     NumDeadGT("lk#xspid",30)
     Dead("lk#xhiv")
 THEN
