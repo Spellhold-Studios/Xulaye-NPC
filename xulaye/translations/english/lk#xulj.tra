@@ -11,7 +11,7 @@
 @10   = ~Did I give you permission to speak, Xulaye?!~
 @11   = ~I apologise, sister.  It will not happen again.~
 @12   = ~See that it does not.~
-@13   = ~Back, foul Koa-Toa fool, or we *shall* kill you!~
+@13   = ~Back, foul Kua-Toa fool, or we *shall* kill you!~
 @14   = ~Yes, <PRO_HESHE> is rather competent.  I have been observing <PRO_HIMHER> carefully, and I have yet to find fault.~
 @15   = ~I am positive <PRO_HESHE> will prove to be of great worth, Matron.~
 @16   = ~Phaere did what she believed best--it's a pity her efforts were less than successful.~
@@ -86,7 +86,7 @@
 @85   = ~We have time for what I say we have time for, fool.~
 @86   = ~Why?  I shall leave that to your oh-so-meagre wonderings, Veldrin.  Suffice to say, there are certain things you should realise.  Certain...facts, of which you may be unaware, which alter your circumstance.~
 @87   = ~After the Descent, Ust Natha was almost forgotten as other cities were founded.  Menzoberranzan.  Faneadar.  Undraeth.  Your own Ched Nasad.  But not all forgot our origins.~
-@88   = ~My family has ruled here for millenia, waiting for the time to strike.  We, of all the Houses, are the strongest.  Not in numbers, but in cunning.  Real strength lies in thought, not action.  It lies in intent, and the way something is done.~
+@88   = ~My family has ruled here for millennia, waiting for the time to strike.  We, of all the Houses, are the strongest.  Not in numbers, but in cunning.  Real strength lies in thought, not action.  It lies in intent, and the way something is done.~
 @89   = ~I would agree with that.  So you believe your House can rule the Underdark?~
 @90   = ~Hardly the strongest, I am sure.  My own house in Ched Nasad is gathering its own forces.~
 @91   = ~What's your point?~
@@ -112,7 +112,7 @@
 @111  = ~That is none of your concern.~
 @112  = ~I wasn't truly ordered here.  I chose to come and aid Ust Natha against the elves.~
 @113  = ~I'm a simple trader, Mistress, forced to fight.  I would much prefer to be peddling my wares, but...~
-@114  = ~Hmph.  While your obediance is to be commended, Veldrin, your lack of initiative is displeasing.  I suppose nothing better could be expected of a solder.~
+@114  = ~Hmph.  While your obedience is to be commended, Veldrin, your lack of initiative is displeasing.  I suppose nothing better could be expected of a solder.~
 @115  = ~I'm hardly a soldier, Mistress.  I was a simple citizen before I was enlisted.~
 @116  = ~Watch your words, 'Mistress', or they'll be your last!~
 @117  = ~Uh...thank you?~
@@ -164,7 +164,7 @@ It seems Xulaye has seen through our ruse, and although she does not seem to be 
 @162  = ~I am a half-orc from the surface.~
 @163  = ~I am a gnome from the surface.~
 @164  = ~I am a human from the surface.~
-@165  = ~I am a halfing from the surface.~
+@165  = ~I am a halfling from the surface.~
 @166  = ~I'm your doom, Xulaye Despana.  It's lovely to meet you.~
 @167  = ~I told you!  I'm a drow, you stupid woman; I may not be familiar with *your* customs, but my skin is dark, just like yours.  What other proof do I need?!~
 @168  = ~Your appearance may be that of a drow, but something very different lurks beneath the surface, I am sure.   You are unfamiliar with our customs and our lives.   Your stance and speech are alien to this place.  You will tell me the truth or you will die.~
@@ -199,13 +199,13 @@ It seems Xulaye has seen through our ruse, and although she does not seem to be 
 @199  = ~You are of use to me, Veldrin; there is no reason to dispose of you...yet.  But watch yourself; for that time may yet come.  Leave me be, fool.  I have many things to consider.~
 @200  = ~I am the only one who can help you, Veldrin.  It would not be wise to kill me.  Our confrontation may come, but it is not yet.~
 @201  = ~We shall see.~
-@202  = ~You were of use to me.  You provided me with an advantage, and despite the fact that your very existance causes hives on the face of the Underdark...it has been worth it.~
+@202  = ~You were of use to me.  You provided me with an advantage, and despite the fact that your very existence causes hives on the face of the Underdark...it has been worth it.~
 @203  = ~You are of use to me, Veldrin, but watch yourself, for the time may come when you cease to be so.~
 @204  = ~You are of use to me, yes.  But watch yourself, for the time may come when you cease to be so.~
-@205  = ~Don't be offensive.  I am far more observant than many drow, Veldrin, due to my profession.  You are of use to me, and despite the fact that your very existance causes hives on the face of the Underdark, it has been worth it~
+@205  = ~Don't be offensive.  I am far more observant than many drow, Veldrin, due to my profession.  You are of use to me, and despite the fact that your very existence causes hives on the face of the Underdark, it has been worth it~
 @206  = ~Hmph.  You may be right, but I am far more observant than many drow, Veldrin, due to my profession.  Don't presume to think that I am stupid.  I *know* you are a surfacer, and such denials hardly help your case.~
 @207  = ~For the time being, you are of use to me, Veldrin, but watch yourself, for the time may come when you cease to be so.~
-@208  = ~Hardly, fool.  Being sacrificed to Lolth is a *privilige!* How little you know of us.  You sicken me.  I *know* you are a surfacer, and such denials hardly help your case.~
+@208  = ~Hardly, fool.  Being sacrificed to Lolth is a *privilege!* How little you know of us.  You sicken me.  I *know* you are a surfacer, and such denials hardly help your case.~
 @210  = ~While that is a terrible fate, Veldrin, it is *hardly* the worst punishment one can inflict.  How little you know of us.  You sicken me.  I *know* you are a surfacer, and such denials hardly help your case.~
 @211  = ~How droll, Veldrin.  I *know* you are a surfacer.  I will not kill you...yet.~
 @212  = ~Veldrin, or whatever your name is, let me make one thing very clear.  As long as you are useful to Phaere, you are useful to me.  If Phaere should decide that you are no longer of use to her...Let us just say that it will serve me far more to let slip what you really are.~ [lk#xul49]
