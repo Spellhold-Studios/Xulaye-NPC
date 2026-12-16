@@ -2,6 +2,18 @@ APPEND ~korganj~
 
 IF WEIGHT #-1
 ~Global("LK#KorganPits","GLOBAL",1)
+    OR(11)
+      AreaCheck("AR2200")
+      AreaCheck("AR2201")
+      AreaCheck("AR2202")
+      AreaCheck("AR2203")
+      AreaCheck("AR2204")
+      AreaCheck("AR2205")
+      AreaCheck("AR2206")
+      AreaCheck("AR2207")
+      AreaCheck("AR2208")
+      AreaCheck("AR2209")
+      AreaCheck("AR2210")
 ~ LK#KPits
 SAY @0
 ++ @1 + LK#KP1

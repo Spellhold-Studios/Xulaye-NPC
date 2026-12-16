@@ -25,6 +25,18 @@ END
 
 IF
     GlobalTimerExpired("LK#KorganPitsTimer","GLOBAL")
+    OR(11)
+      AreaCheck("AR2200")
+      AreaCheck("AR2201")
+      AreaCheck("AR2202")
+      AreaCheck("AR2203")
+      AreaCheck("AR2204")
+      AreaCheck("AR2205")
+      AreaCheck("AR2206")
+      AreaCheck("AR2207")
+      AreaCheck("AR2208")
+      AreaCheck("AR2209")
+      AreaCheck("AR2210")
     Global("LK#KorganPitsCheck","LOCALS",1)
     Global("LK#KorganPits","GLOBAL",0)
 THEN
@@ -37,6 +49,18 @@ END
 IF
     InParty(Myself)
     GlobalTimerExpired("LK#KorganPitsTimer","GLOBAL")
+    OR(11)
+      AreaCheck("AR2200")
+      AreaCheck("AR2201")
+      AreaCheck("AR2202")
+      AreaCheck("AR2203")
+      AreaCheck("AR2204")
+      AreaCheck("AR2205")
+      AreaCheck("AR2206")
+      AreaCheck("AR2207")
+      AreaCheck("AR2208")
+      AreaCheck("AR2209")
+      AreaCheck("AR2210")
     Global("LK#KorganPitsCheck","LOCALS",1)
     Global("LK#KorganPits","GLOBAL",1)
 THEN

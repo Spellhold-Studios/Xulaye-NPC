@@ -570,6 +570,7 @@ END
 
 // Xulaye's PID
 BEGIN @84
+  REQUIRE_COMPONENT ~xulaye.tp2~ ~0~ @86
 
 // Compiles dialogue
   COMPILE ~xulaye/dialogue/lk#xpid.d~
