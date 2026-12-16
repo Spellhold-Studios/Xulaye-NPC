@@ -37,7 +37,6 @@ Detect(NearestEnemyOf(Myself))
 Global("preparation","locals",0) // Spell Sequencer from a scroll
 THEN
 RESPONSE #100
-DisplayStringHead(Myself,@2)
 ReallyForceSpell(Myself,WIZARD_IMPROVED_INVISIBILITY)
 ReallyForceSpell(Myself,WIZARD_STONE_SKIN)
 ReallyForceSpell(Myself,WIZARD_HASTE)
@@ -690,7 +689,7 @@ StateCheck(LastSeenBy(Myself),STATE_HASTED)
 Global("dispel","locals",1)
 THEN
 RESPONSE #100
-SetGlobal("dispel","locals",1)
+SetGlobal("dispel","locals",2)
 RESPONSE #300
 Continue()
 END

@@ -71,6 +71,7 @@ END
 
 // If Xulaye + PC wins fight with Demon and Ardulace...
 IF
+  Global("LK#XulayeWins","GLOBAL",0)
   InParty("Xulaye")
   Dead("Ardulace")
   Dead("UDDEMON")

@@ -46,7 +46,7 @@ IF ~~ LK#KP2_12
 SAY @20
 =
 @21 
-IF ~~ THEN DO ~JoinParty() SetGlobal("KorganJoined","GLOBAL",1) GiveGoldForce(500) SetGlobal("LK#KorganPits","LOCALS",3)~ EXIT
+IF ~~ THEN DO ~SetGlobal("KickedOut","LOCALS",0) JoinParty() SetGlobal("KorganJoined","GLOBAL",1) GiveGoldForce(500) SetGlobal("LK#KorganPits","GLOBAL",3)~ EXIT
 END
 
 IF ~~ LK#KP2_13
@@ -100,7 +100,7 @@ END
 
 IF ~~ LK#KP3_1
 SAY @38
-IF ~~ THEN DO ~JoinParty() SetGlobal("KorganJoined","GLOBAL",1) GiveGoldForce(800) SetGlobal("LK#KorganPits","LOCALS",3)~ EXIT
+IF ~~ THEN DO ~SetGlobal("KickedOut","LOCALS",0) JoinParty() SetGlobal("KorganJoined","GLOBAL",1) GiveGoldForce(800) SetGlobal("LK#KorganPits","GLOBAL",3)~ EXIT
 END
 
 IF ~~ LK#KP3_2

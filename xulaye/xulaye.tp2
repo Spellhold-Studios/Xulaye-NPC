@@ -5,7 +5,7 @@
 BACKUP ~xulaye/backup~
 AUTHOR ~K'aeloree (kae@spellholdstudios.net) and others~
 
-VERSION ~v2.0~
+VERSION ~v2.1~
 
 README ~xulaye/xulaye_readme.htm~
 
@@ -570,6 +570,7 @@ END
 
 // Xulaye's PID
 BEGIN @84
+  REQUIRE_COMPONENT ~xulaye.tp2~ ~0~ @86
 
 // Compiles dialogue
   COMPILE ~xulaye/dialogue/lk#xpid.d~

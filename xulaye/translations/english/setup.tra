@@ -20,7 +20,7 @@ After a short conversation with Mistress Larace of House Kii'Rret, we have paid 
 I have agreed to retrieve a set of armor for Matron Larace in exchange for the aid of House Kii'Rret.  It is in the possession of some duergar to the southwest.  When we have it, she has told us to give it to her envoy, Ikaxan, who will be waiting in the Male Fighter's Guild in Ust Natha.~
 @7    = ~Familial Intrigue
     
-I have secured the armor from the duergar, and now need to hand it to Ikaxan in the Male Fighter's Guild building in Ust Natha.  It is a very finely wrought piece of armor--it's no wonder the Matronw ould want it in her posession.~
+I have secured the armor from the duergar, and now need to hand it to Ikaxan in the Male Fighter's Guild building in Ust Natha.  It is a very finely wrought piece of armor--it's no wonder the Matron would want it in her possession.~
 @8    = ~Familial Intrigue
     
 I have agreed to get Carlig one of three things in return for the armor Matron Larace requires.  Unfortunately, it doesn't seem that any of these things will be particularly easy to find; the eye of an Elder Orb, blood from a Mind Flayer Elder Brain or the blood of a Kua-Toan prince.  He believes there is an Elder Orb in the eastern tunnels, and a Kua-Toan city to the west, but he is not sure where I would be able to find an Elder Brain.~
@@ -72,7 +72,7 @@ After my surfacer heritage was unveiled by the demon, we attacked.  If all goes 
 @48   = ~I am not your servant! Carry your own garbage!~ [lk#xul31]
 @49   = ~You are behaving - passably.~ [lk#xul32]
 @50   = ~Why am I not surprised by your incompetence?~ [lk#xul33]
-@51   = ~Such idiocy is apalling.~ [lk#xul34]
+@51   = ~Such idiocy is appalling.~ [lk#xul34]
 @52   = ~This has gone on long enough! Your failures shall bring you death!~ [lk#xul35]
 @53   = ~They will never know what hit them...~ [lk#xul36]
 @54   = ~Striking from the shadows is *such* a thrill...~ [lk#xul37]
@@ -89,7 +89,7 @@ After my surfacer heritage was unveiled by the demon, we attacked.  If all goes 
 @65   = ~Drow Priestess~
 @66   = ~Skeleton~
 @67   = ~Temple Guard~
-@68   = ~Kii'Ret Guard~
+@68   = ~Kii'Rret Guard~
 @69   = ~Small Spider~
 @70   = ~Giant Spider~
 @71   = ~Phase Spider~
@@ -145,3 +145,4 @@ Not Usable By:
  Wizard Slayer~
 @84   = ~Xulaye's Player Initiated Dialogues~
 @85   = ~Korgan Fights at the Pits~
+@86   = ~Install the main Xulaye component first.~

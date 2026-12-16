@@ -11,23 +11,6 @@ THEN
 END
 
 
-// Adds Kii'Ret warriors in place in Ust Natha
-IF
-    Global("LK#XulayeSecuredCity","GLOBAL",2)
-THEN
-  RESPONSE #100
-    IncrementGlobal("LK#XulayeSecuredCity","GLOBAL",1)
-    CreateCreature("lk#xgk5",[1278.3003],5)
-    CreateCreature("lk#xgk5",[1343.3480],13)
-    CreateCreature("lk#xgk5",[2558.2100],6)
-    CreateCreature("lk#xgk5",[3861.1108],2)
-    CreateCreature("lk#xgk5",[4144.441],5)
-    CreateCreature("lk#xgk5",[1963.1594],5)
-    CreateCreature("lk#xgk5",[4074.2456],5)
-    CreateCreature("lk#xgk5",[4127.2508],5)
-END
-
-
 // Xulaye left party angry confrontation...
 IF
     Global("LK#XulayeLeftAngry","GLOBAL",1)
@@ -60,11 +43,19 @@ THEN
 END
 
 
-// Closing the gates
+// Closing the gates and posting the Kii'Ret warriors
 IF  
     Global("LK#XulayeWins","GLOBAL",5)
 THEN
   RESPONSE #100
+    CreateCreature("lk#xgk5",[1278.3003],5)
+    CreateCreature("lk#xgk5",[1343.3480],13)
+    CreateCreature("lk#xgk5",[2558.2100],6)
+    CreateCreature("lk#xgk5",[3861.1108],2)
+    CreateCreature("lk#xgk5",[4144.441],5)
+    CreateCreature("lk#xgk5",[1963.1594],5)
+    CreateCreature("lk#xgk5",[4074.2456],5)
+    CreateCreature("lk#xgk5",[4127.2508],5)
     TriggerActivation("TRAN2201",FALSE)
     IncrementGlobal("LK#XulayeWins","GLOBAL",1)
 END
